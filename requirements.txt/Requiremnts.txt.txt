@@ -1,0 +1,11 @@
+The simple requirements: 
+Core Jupyter environment
+notebook==7.5.2
+
+Data manipulation
+numpy==1.26.2
+pandas==2.1.1
+
+Data visualization
+matplotlib==3.8.1
+seaborn==0.12.2
